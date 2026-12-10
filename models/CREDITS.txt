@@ -1,3 +1,11 @@
-Soldier.glb
-- Source: three.js examples (https://github.com/mrdoob/three.js/tree/r170/examples/models/gltf)
-- Character and animations originally from Mixamo (https://www.mixamo.com)
+models/kaykit/*.glb (Knight, Barbarian, Mage, Rogue, Rogue_Hooded)
+- Source: KayKit Character Pack: Adventurers 1.0 by Kay Lousberg (www.kaylousberg.com)
+  https://github.com/KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0
+- License: Creative Commons Zero (CC0 1.0) - free for personal and commercial use, credit not required.
+- Changes: unused weapon props removed; Knight.glb keeps 17 of the 75 animations
+  (Idle, Unarmed_Idle, Walking_A, Running_A, punches, aiming, spellcast, hit, cheer...), the others keep none
+  (all five share the same rig, so the Knight's animations drive every character).
+  Colors are repainted at runtime for each enemy type.
+
+vendor/jsm/utils/*, vendor/jsm/loaders/*
+- three.js r170 examples (MIT), see vendor/THREE-LICENSE
